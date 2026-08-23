@@ -2,7 +2,8 @@
 // BugLens Authentication
 // =====================================================
 
-const loginForm = document.getElementById("loginForm");
+const loginForm =
+    document.getElementById("loginForm");
 
 const passwordInput =
     document.getElementById("password");
@@ -52,15 +53,11 @@ loginForm.addEventListener("submit", async (event) => {
 
     const email =
         document.getElementById("email")
-        .value
-        .trim();
+            .value
+            .trim();
 
     const password =
         passwordInput.value;
-
-    const rememberMe =
-        document.getElementById("rememberMe")
-        .checked;
 
 
     if (!email || !password) {
@@ -79,7 +76,6 @@ loginForm.addEventListener("submit", async (event) => {
     loginButton.textContent =
         "Signing In...";
 
-
     showLoginStatus(
         "Authenticating...",
         ""
@@ -88,14 +84,8 @@ loginForm.addEventListener("submit", async (event) => {
 
     try {
 
-        /*
-         * Backend endpoint we will create:
-         *
-         * POST /api/users/login
-         */
-
         const response = await fetch(
-            "http://localhost:5000/api/users/login",
+            "http://localhost:3000/api/users/login",
             {
                 method: "POST",
 
@@ -105,8 +95,7 @@ loginForm.addEventListener("submit", async (event) => {
 
                 body: JSON.stringify({
                     email,
-                    password,
-                    rememberMe
+                    password
                 })
             }
         );
@@ -126,13 +115,27 @@ loginForm.addEventListener("submit", async (event) => {
         }
 
 
-        // Save authentication information
+        // =================================================
+        // Save JWT token
+        // =================================================
 
-        if (data.accessToken) {
+        if (data.token) {
 
             localStorage.setItem(
                 "buglens_access_token",
-                data.accessToken
+                data.token
+            );
+
+        }
+
+
+        // Save user information if needed later
+
+        if (data.user) {
+
+            localStorage.setItem(
+                "buglens_user",
+                JSON.stringify(data.user)
             );
 
         }
@@ -166,6 +169,7 @@ loginForm.addEventListener("submit", async (event) => {
             "Unable to login.",
             "error"
         );
+
 
     } finally {
 

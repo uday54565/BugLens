@@ -67,31 +67,56 @@ registerForm.addEventListener(
         event.preventDefault();
 
 
-        const name =
+        const fullName =
             document.getElementById("name")
                 .value
                 .trim();
+
+
+        const username =
+            document.getElementById("username")
+                .value
+                .trim();
+
 
         const email =
             document.getElementById("email")
                 .value
                 .trim();
 
+
         const password =
             passwordInput.value;
+
 
         const confirmPassword =
             confirmPasswordInput.value;
 
 
-        // ---------------------------------------------
+        // =================================================
         // Validation
-        // ---------------------------------------------
+        // =================================================
 
-        if (!name || !email || !password) {
+        if (
+            !fullName ||
+            !username ||
+            !email ||
+            !password
+        ) {
 
             showRegisterStatus(
                 "Please fill in all required fields.",
+                "error"
+            );
+
+            return;
+        }
+
+
+        if (username.length < 3) {
+
+            showRegisterStatus(
+                "Username must contain at least 3 characters.",
                 "error"
             );
 
@@ -121,14 +146,15 @@ registerForm.addEventListener(
         }
 
 
-        // ---------------------------------------------
+        // =================================================
         // Loading
-        // ---------------------------------------------
+        // =================================================
 
         registerButton.disabled = true;
 
         registerButton.textContent =
             "Creating Account...";
+
 
         showRegisterStatus(
             "Creating your account...",
@@ -138,14 +164,8 @@ registerForm.addEventListener(
 
         try {
 
-            /*
-             * Backend endpoint:
-             *
-             * POST /api/users/register
-             */
-
             const response = await fetch(
-                "http://localhost:5000/api/users/register",
+                "http://localhost:3000/api/users/register",
                 {
                     method: "POST",
 
@@ -154,7 +174,8 @@ registerForm.addEventListener(
                     },
 
                     body: JSON.stringify({
-                        name,
+                        fullName,
+                        username,
                         email,
                         password
                     })
@@ -176,9 +197,9 @@ registerForm.addEventListener(
             }
 
 
-            // -----------------------------------------
+            // =================================================
             // Success
-            // -----------------------------------------
+            // =================================================
 
             showRegisterStatus(
                 "Account created successfully. Redirecting...",
@@ -237,7 +258,9 @@ function showRegisterStatus(
         "auth-status";
 
     if (type) {
+
         registerStatus.classList.add(type);
+
     }
 
 }
