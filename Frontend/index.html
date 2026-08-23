@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>BugLens | Digital Quality & Trust</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <header class="navbar">
+
+        <div class="logo">
+            Bug<span>Lens</span>
+        </div>
+
+        <nav>
+            <ul class="nav-links">
+                <li>
+                    <a href="#home">Home</a>
+                </li>
+
+                <li>
+                    <a href="#features">Features</a>
+                </li>
+
+                <li>
+                    <a href="#how-it-works">How It Works</a>
+                </li>
+
+                <li>
+                    <a href="#about">About</a>
+                </li>
+            </ul>
+        </nav>
+
+        <div class="nav-actions">
+
+            <a href="login.html" class="btn btn-outline">
+                Login
+            </a>
+
+            <a href="register.html" class="btn btn-primary">
+                Get Started
+            </a>
+
+        </div>
+
+    </header>
+
+
+    <!-- ================= HERO SECTION ================= -->
+
+    <main>
+
+        <section class="hero" id="home">
+
+            <div class="hero-content">
+
+                <div class="hero-badge">
+                    Automated Digital Quality & Trust Platform
+                </div>
+
+                <h1>
+                    Find Problems
+                    <span>Before Your Users Do.</span>
+                </h1>
+
+                <p>
+                    BugLens automatically analyzes websites, detects bugs,
+                    collects evidence, and generates intelligent reports.
+                    It can also help identify potential online impersonation
+                    using publicly available profile signals.
+                </p>
+
+                <div class="hero-actions">
+
+                    <a href="#scanner" class="btn btn-primary">
+                        Start Scanning
+                    </a>
+
+                    <a href="#features" class="btn btn-secondary">
+                        Explore Features
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- Website Scanner Card -->
+
+            <div class="scanner-card" id="scanner">
+
+                <div class="scanner-icon">
+                    🌐
+                </div>
+
+                <h2>
+                    Website Scanner
+                </h2>
+
+                <p>
+                    Enter a website URL and let BugLens inspect it
+                    automatically.
+                </p>
+
+                <form id="scanForm">
+
+                    <label for="websiteUrl">
+                        Website URL
+                    </label>
+
+                    <input
+                        type="url"
+                        id="websiteUrl"
+                        name="websiteUrl"
+                        placeholder="https://example.com"
+                        required
+                    >
+
+                    <button
+                        type="submit"
+                        class="btn btn-primary scan-btn"
+                    >
+                        Scan Website
+                    </button>
+
+                </form>
+
+                <div class="scan-status" id="scanStatus">
+                    <!-- Scan status will appear here -->
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= FEATURES ================= -->
+
+        <section class="features" id="features">
+
+            <div class="section-heading">
+
+                <div class="section-badge">
+                    What BugLens Does
+                </div>
+
+                <h2>
+                    One Platform for Digital Quality
+                    & Trust
+                </h2>
+
+                <p>
+                    BugLens combines automated website testing,
+                    intelligent bug analysis, and potential
+                    impersonation detection.
+                </p>
+
+            </div>
+
+
+            <div class="feature-grid">
+
+
+                <!-- Feature 1 -->
+
+                <article class="feature-card">
+
+                    <div class="feature-icon">
+                        🔗
+                    </div>
+
+                    <h3>
+                        Website Bug Detection
+                    </h3>
+
+                    <p>
+                        Detect broken links, missing images,
+                        JavaScript errors, failed network requests,
+                        and functional problems.
+                    </p>
+
+                </article>
+
+
+                <!-- Feature 2 -->
+
+                <article class="feature-card">
+
+                    <div class="feature-icon">
+                        ⚡
+                    </div>
+
+                    <h3>
+                        Performance & Accessibility
+                    </h3>
+
+                    <p>
+                        Analyze website performance, responsiveness,
+                        and accessibility-related issues.
+                    </p>
+
+                </article>
+
+
+                <!-- Feature 3 -->
+
+                <article class="feature-card">
+
+                    <div class="feature-icon">
+                        🤖
+                    </div>
+
+                    <h3>
+                        AI Bug Analysis
+                    </h3>
+
+                    <p>
+                        Convert technical errors into understandable
+                        explanations, severity levels, and possible fixes.
+                    </p>
+
+                </article>
+
+
+                <!-- Feature 4 -->
+
+                <article class="feature-card">
+
+                    <div class="feature-icon">
+                        📸
+                    </div>
+
+                    <h3>
+                        Evidence Collection
+                    </h3>
+
+                    <p>
+                        Collect screenshots, console errors, network
+                        responses, and other evidence for detected issues.
+                    </p>
+
+                </article>
+
+
+                <!-- Feature 5 -->
+
+                <article class="feature-card">
+
+                    <div class="feature-icon">
+                        🔎
+                    </div>
+
+                    <h3>
+                        Potential Impersonation
+                    </h3>
+
+                    <p>
+                        Analyze publicly available profile signals such
+                        as usernames, names, and profile images.
+                    </p>
+
+                </article>
+
+
+                <!-- Feature 6 -->
+
+                <article class="feature-card">
+
+                    <div class="feature-icon">
+                        📊
+                    </div>
+
+                    <h3>
+                        Smart Reports
+                    </h3>
+
+                    <p>
+                        Get centralized reports with bug severity,
+                        risk scores, evidence, and recommendations.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= HOW IT WORKS ================= -->
+
+        <section class="how-it-works" id="how-it-works">
+
+            <div class="section-heading">
+
+                <div class="section-badge">
+                    Workflow
+                </div>
+
+                <h2>
+                    How BugLens Works
+                </h2>
+
+                <p>
+                    From URL to intelligent bug report.
+                </p>
+
+            </div>
+
+
+            <div class="workflow">
+
+                <div class="workflow-step">
+
+                    <div class="step-number">
+                        01
+                    </div>
+
+                    <h3>
+                        Enter URL
+                    </h3>
+
+                    <p>
+                        User provides a website URL.
+                    </p>
+
+                </div>
+
+
+                <div class="workflow-step">
+
+                    <div class="step-number">
+                        02
+                    </div>
+
+                    <h3>
+                        Create Scan
+                    </h3>
+
+                    <p>
+                        Backend creates and queues the scan request.
+                    </p>
+
+                </div>
+
+
+                <div class="workflow-step">
+
+                    <div class="step-number">
+                        03
+                    </div>
+
+                    <h3>
+                        Automated Analysis
+                    </h3>
+
+                    <p>
+                        BugLens opens and analyzes the website.
+                    </p>
+
+                </div>
+
+
+                <div class="workflow-step">
+
+                    <div class="step-number">
+                        04
+                    </div>
+
+                    <h3>
+                        Collect Evidence
+                    </h3>
+
+                    <p>
+                        Errors, screenshots, and network information
+                        are collected.
+                    </p>
+
+                </div>
+
+
+                <div class="workflow-step">
+
+                    <div class="step-number">
+                        05
+                    </div>
+
+                    <h3>
+                        Generate Report
+                    </h3>
+
+                    <p>
+                        Results are analyzed and presented to the user.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= ABOUT ================= -->
+
+        <section class="about" id="about">
+
+            <div class="about-content">
+
+                <div class="section-badge">
+                    About BugLens
+                </div>
+
+                <h2>
+                    Making Digital Quality
+                    Easier to Understand
+                </h2>
+
+                <p>
+                    BugLens is designed to reduce the manual effort
+                    involved in website testing and digital identity
+                    analysis.
+                </p>
+
+                <p>
+                    Instead of forcing users to inspect multiple tools
+                    and raw technical errors, BugLens collects evidence,
+                    analyzes the findings, and presents them through
+                    a centralized report.
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="footer">
+
+        <div class="footer-content">
+
+            <div class="logo">
+                Bug<span>Lens</span>
+            </div>
+
+            <p>
+                Automated Digital Quality & Trust Platform
+            </p>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            <p>
+                © 2026 BugLens. All rights reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- JavaScript -->
+    <script src="./js/script.js"></script>
+
+</body>
+
+</html>

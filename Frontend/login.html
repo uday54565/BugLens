@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Login | BugLens</title>
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="./css/style.css">
+
+    <!-- Authentication CSS -->
+    <link rel="stylesheet" href="./css/auth.css">
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <header class="navbar">
+
+        <a href="index.html" class="logo">
+            Bug<span>Lens</span>
+        </a>
+
+        <div class="auth-nav">
+
+            <span>
+                Don't have an account?
+            </span>
+
+            <a
+                href="register.html"
+                class="btn btn-outline"
+            >
+                Create Account
+            </a>
+
+        </div>
+
+    </header>
+
+
+    <!-- ================= LOGIN ================= -->
+
+    <main class="auth-page">
+
+        <!-- Background decoration -->
+
+        <div class="auth-glow auth-glow-one"></div>
+        <div class="auth-glow auth-glow-two"></div>
+
+
+        <section class="auth-container">
+
+            <!-- Left side -->
+
+            <div class="auth-info">
+
+                <div class="hero-badge">
+                    Welcome Back
+                </div>
+
+                <h1>
+                    Your digital
+                    <span>command center.</span>
+                </h1>
+
+                <p>
+                    Sign in to access your BugLens dashboard,
+                    monitor website scans, review detected issues,
+                    and manage your digital trust analysis.
+                </p>
+
+
+                <div class="auth-features">
+
+                    <div class="auth-feature">
+
+                        <div class="auth-feature-icon">
+                            ◈
+                        </div>
+
+                        <div>
+                            <h3>
+                                Automated Scanning
+                            </h3>
+
+                            <p>
+                                Analyze websites without
+                                manual testing.
+                            </p>
+                        </div>
+
+                    </div>
+
+
+                    <div class="auth-feature">
+
+                        <div class="auth-feature-icon">
+                            ◉
+                        </div>
+
+                        <div>
+                            <h3>
+                                Intelligent Reports
+                            </h3>
+
+                            <p>
+                                Understand technical issues
+                                through clear reports.
+                            </p>
+                        </div>
+
+                    </div>
+
+
+                    <div class="auth-feature">
+
+                        <div class="auth-feature-icon">
+                            ◎
+                        </div>
+
+                        <div>
+                            <h3>
+                                Centralized Dashboard
+                            </h3>
+
+                            <p>
+                                Keep your scans and findings
+                                in one place.
+                            </p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Login card -->
+
+            <div class="auth-card">
+
+                <div class="auth-card-header">
+
+                    <div class="auth-icon">
+                        🔐
+                    </div>
+
+                    <h2>
+                        Sign in to BugLens
+                    </h2>
+
+                    <p>
+                        Enter your credentials to continue.
+                    </p>
+
+                </div>
+
+
+                <!-- Login form -->
+
+                <form id="loginForm">
+
+                    <!-- Email -->
+
+                    <div class="form-group">
+
+                        <label for="email">
+                            Email Address
+                        </label>
+
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="you@example.com"
+                            autocomplete="email"
+                            required
+                        >
+
+                    </div>
+
+
+                    <!-- Password -->
+
+                    <div class="form-group">
+
+                        <div class="password-label">
+
+                            <label for="password">
+                                Password
+                            </label>
+
+                            <a href="#">
+                                Forgot password?
+                            </a>
+
+                        </div>
+
+                        <div class="password-wrapper">
+
+                            <input
+                                type="password"
+                                id="password"
+                                name="password"
+                                placeholder="Enter your password"
+                                autocomplete="current-password"
+                                required
+                            >
+
+                            <button
+                                type="button"
+                                id="togglePassword"
+                                class="password-toggle"
+                                aria-label="Show password"
+                            >
+                                Show
+                            </button>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Remember me -->
+
+                    <div class="remember-row">
+
+                        <label class="checkbox-container">
+
+                            <input
+                                type="checkbox"
+                                id="rememberMe"
+                                name="rememberMe"
+                            >
+
+                            <span class="custom-checkbox"></span>
+
+                            <span>
+                                Remember me
+                            </span>
+
+                        </label>
+
+                    </div>
+
+
+                    <!-- Submit -->
+
+                    <button
+                        type="submit"
+                        class="btn btn-primary auth-submit"
+                        id="loginButton"
+                    >
+                        Sign In
+                    </button>
+
+
+                    <!-- Status -->
+
+                    <div
+                        id="loginStatus"
+                        class="auth-status"
+                    ></div>
+
+                </form>
+
+
+                <!-- Register -->
+
+                <div class="auth-divider">
+                    <span>OR</span>
+                </div>
+
+                <div class="auth-register">
+
+                    <p>
+                        Don't have a BugLens account?
+                    </p>
+
+                    <a href="register.html">
+                        Create an account
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="auth-footer">
+
+        <p>
+            © 2026 BugLens. Automated Digital Quality & Trust Platform.
+        </p>
+
+    </footer>
+
+
+    <!-- JavaScript -->
+
+    <script src="./js/auth.js"></script>
+
+</body>
+
+</html>

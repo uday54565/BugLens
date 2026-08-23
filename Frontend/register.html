@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Create Account | BugLens</title>
+
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./css/auth.css">
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <header class="navbar">
+
+        <a href="index.html" class="logo">
+            Bug<span>Lens</span>
+        </a>
+
+        <div class="auth-nav">
+
+            <span>
+                Already have an account?
+            </span>
+
+            <a
+                href="login.html"
+                class="btn btn-outline"
+            >
+                Sign In
+            </a>
+
+        </div>
+
+    </header>
+
+
+    <!-- ================= REGISTER PAGE ================= -->
+
+    <main class="auth-page">
+
+        <div class="auth-glow auth-glow-one"></div>
+        <div class="auth-glow auth-glow-two"></div>
+
+
+        <section class="auth-container">
+
+            <!-- ================= LEFT CONTENT ================= -->
+
+            <div class="auth-info">
+
+                <div class="hero-badge">
+                    Start Your Journey
+                </div>
+
+                <h1>
+                    Build a safer
+                    <span>digital world.</span>
+                </h1>
+
+                <p>
+                    Create your BugLens account and get access to
+                    automated website analysis, intelligent bug
+                    reports, and digital trust insights.
+                </p>
+
+
+                <div class="auth-features">
+
+                    <div class="auth-feature">
+
+                        <div class="auth-feature-icon">
+                            ◈
+                        </div>
+
+                        <div>
+
+                            <h3>
+                                Scan Websites
+                            </h3>
+
+                            <p>
+                                Find bugs and technical issues automatically.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="auth-feature">
+
+                        <div class="auth-feature-icon">
+                            ◉
+                        </div>
+
+                        <div>
+
+                            <h3>
+                                Understand Issues
+                            </h3>
+
+                            <p>
+                                Get clear explanations and recommendations.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="auth-feature">
+
+                        <div class="auth-feature-icon">
+                            ◎
+                        </div>
+
+                        <div>
+
+                            <h3>
+                                Track Everything
+                            </h3>
+
+                            <p>
+                                Manage scans and findings from one dashboard.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- ================= REGISTER CARD ================= -->
+
+            <div class="auth-card">
+
+                <div class="auth-card-header">
+
+                    <div class="auth-icon">
+                        ✦
+                    </div>
+
+                    <h2>
+                        Create your account
+                    </h2>
+
+                    <p>
+                        Join BugLens and start analyzing.
+                    </p>
+
+                </div>
+
+
+                <!-- Register Form -->
+
+                <form id="registerForm">
+
+
+                    <!-- Full Name -->
+
+                    <div class="form-group">
+
+                        <label for="name">
+                            Full Name
+                        </label>
+
+                        <input
+                            type="text"
+                            id="name"
+                            name="name"
+                            placeholder="Your full name"
+                            autocomplete="name"
+                            required
+                        >
+
+                    </div>
+
+
+                    <!-- Email -->
+
+                    <div class="form-group">
+
+                        <label for="email">
+                            Email Address
+                        </label>
+
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="you@example.com"
+                            autocomplete="email"
+                            required
+                        >
+
+                    </div>
+
+
+                    <!-- Password -->
+
+                    <div class="form-group">
+
+                        <label for="password">
+                            Password
+                        </label>
+
+                        <div class="password-wrapper">
+
+                            <input
+                                type="password"
+                                id="password"
+                                name="password"
+                                placeholder="Create a strong password"
+                                autocomplete="new-password"
+                                minlength="8"
+                                required
+                            >
+
+                            <button
+                                type="button"
+                                id="togglePassword"
+                                class="password-toggle"
+                            >
+                                Show
+                            </button>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Confirm Password -->
+
+                    <div class="form-group">
+
+                        <label for="confirmPassword">
+                            Confirm Password
+                        </label>
+
+                        <div class="password-wrapper">
+
+                            <input
+                                type="password"
+                                id="confirmPassword"
+                                name="confirmPassword"
+                                placeholder="Repeat your password"
+                                autocomplete="new-password"
+                                minlength="8"
+                                required
+                            >
+
+                            <button
+                                type="button"
+                                id="toggleConfirmPassword"
+                                class="password-toggle"
+                            >
+                                Show
+                            </button>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Terms -->
+
+                    <div class="remember-row">
+
+                        <label class="checkbox-container">
+
+                            <input
+                                type="checkbox"
+                                id="terms"
+                                name="terms"
+                                required
+                            >
+
+                            <span class="custom-checkbox"></span>
+
+                            <span>
+                                I agree to the BugLens terms and privacy policy.
+                            </span>
+
+                        </label>
+
+                    </div>
+
+
+                    <!-- Submit -->
+
+                    <button
+                        type="submit"
+                        class="btn btn-primary auth-submit"
+                        id="registerButton"
+                    >
+                        Create Account
+                    </button>
+
+
+                    <!-- Status -->
+
+                    <div
+                        id="registerStatus"
+                        class="auth-status"
+                    ></div>
+
+                </form>
+
+
+                <!-- Login -->
+
+                <div class="auth-divider">
+                    <span>OR</span>
+                </div>
+
+
+                <div class="auth-register">
+
+                    <p>
+                        Already have a BugLens account?
+                    </p>
+
+                    <a href="login.html">
+                        Sign in
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="auth-footer">
+
+        <p>
+            © 2026 BugLens. Automated Digital Quality & Trust Platform.
+        </p>
+
+    </footer>
+
+
+    <!-- JavaScript -->
+
+    <script src="./js/register.js"></script>
+
+</body>
+
+</html>

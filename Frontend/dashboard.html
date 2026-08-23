@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Dashboard | BugLens</title>
+
+    <link
+        rel="stylesheet"
+        href="./css/style.css"
+    >
+
+    <link
+        rel="stylesheet"
+        href="./css/dashboard.css"
+    >
+</head>
+
+
+<body>
+
+    <!-- =================================================
+         SIDEBAR
+         ================================================= -->
+
+    <aside class="sidebar">
+
+        <div class="sidebar-logo">
+
+            <a
+                href="index.html"
+                class="logo"
+            >
+                Bug<span>Lens</span>
+            </a>
+
+        </div>
+
+
+        <nav class="sidebar-nav">
+
+            <a
+                href="dashboard.html"
+                class="sidebar-link active"
+            >
+                <span class="nav-icon">⌂</span>
+                <span>Overview</span>
+            </a>
+
+
+            <a
+                href="scan.html"
+                class="sidebar-link"
+            >
+                <span class="nav-icon">⌕</span>
+                <span>Website Scanner</span>
+            </a>
+
+
+            <a
+                href="#"
+                class="sidebar-link"
+            >
+                <span class="nav-icon">◉</span>
+                <span>Fake Account Finder</span>
+                <span class="coming-soon">Soon</span>
+            </a>
+
+
+            <a
+                href="#"
+                class="sidebar-link"
+            >
+                <span class="nav-icon">▣</span>
+                <span>Scan History</span>
+            </a>
+
+
+            <a
+                href="#"
+                class="sidebar-link"
+            >
+                <span class="nav-icon">⚙</span>
+                <span>Settings</span>
+            </a>
+
+        </nav>
+
+
+        <div class="sidebar-bottom">
+
+            <div class="sidebar-status">
+
+                <span class="status-dot"></span>
+
+                <span>
+                    BugLens Engine
+                </span>
+
+                <strong>
+                    Online
+                </strong>
+
+            </div>
+
+
+            <button
+                id="logoutButton"
+                class="logout-button"
+            >
+                <span>↪</span>
+                Logout
+            </button>
+
+        </div>
+
+    </aside>
+
+
+
+    <!-- =================================================
+         MAIN CONTENT
+         ================================================= -->
+
+    <main class="dashboard-main">
+
+
+        <!-- TOP BAR -->
+
+        <header class="dashboard-header">
+
+            <div>
+
+                <p class="header-label">
+                    BUGLENS / OVERVIEW
+                </p>
+
+                <h1>
+                    Good to see you,
+                    <span id="userName">
+                        Developer
+                    </span>.
+                </h1>
+
+            </div>
+
+
+            <div class="header-actions">
+
+                <button
+                    class="notification-button"
+                    title="Notifications"
+                >
+                    ♢
+
+                    <span class="notification-dot"></span>
+                </button>
+
+
+                <div class="user-profile">
+
+                    <div class="user-avatar">
+                        U
+                    </div>
+
+                    <div class="user-details">
+
+                        <strong id="userEmail">
+                            user@example.com
+                        </strong>
+
+                        <span>
+                            Developer
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </header>
+
+
+
+        <!-- =================================================
+             HERO SCAN CARD
+             ================================================= -->
+
+        <section class="scan-hero">
+
+            <div class="scan-hero-content">
+
+                <div class="scan-label">
+                    <span class="pulse-dot"></span>
+                    READY TO SCAN
+                </div>
+
+                <h2>
+                    Find what
+                    <span>humans miss.</span>
+                </h2>
+
+                <p>
+                    Enter a website URL and let BugLens
+                    analyze its pages, resources, images,
+                    links, and technical issues.
+                </p>
+
+
+                <a
+                    href="scan.html"
+                    class="btn btn-primary scan-now-button"
+                >
+                    Start New Scan
+                    <span>→</span>
+                </a>
+
+            </div>
+
+
+            <div class="scan-visual">
+
+                <div class="radar">
+
+                    <div class="radar-ring ring-one"></div>
+                    <div class="radar-ring ring-two"></div>
+                    <div class="radar-ring ring-three"></div>
+
+                    <div class="radar-line"></div>
+
+                    <div class="radar-center">
+                        <span></span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             STATISTICS
+             ================================================= -->
+
+        <section class="stats-grid">
+
+
+            <div class="stat-card">
+
+                <div class="stat-top">
+
+                    <span class="stat-icon blue">
+                        ◈
+                    </span>
+
+                    <span class="stat-trend">
+                        All Time
+                    </span>
+
+                </div>
+
+                <p>
+                    Total Scans
+                </p>
+
+                <h3 id="totalScans">
+                    0
+                </h3>
+
+            </div>
+
+
+            <div class="stat-card">
+
+                <div class="stat-top">
+
+                    <span class="stat-icon red">
+                        !
+                    </span>
+
+                    <span class="stat-trend">
+                        Detected
+                    </span>
+
+                </div>
+
+                <p>
+                    Issues Found
+                </p>
+
+                <h3 id="issuesFound">
+                    0
+                </h3>
+
+            </div>
+
+
+            <div class="stat-card">
+
+                <div class="stat-top">
+
+                    <span class="stat-icon mint">
+                        ✓
+                    </span>
+
+                    <span class="stat-trend">
+                        Healthy
+                    </span>
+
+                </div>
+
+                <p>
+                    Successful Scans
+                </p>
+
+                <h3 id="successfulScans">
+                    0
+                </h3>
+
+            </div>
+
+
+            <div class="stat-card">
+
+                <div class="stat-top">
+
+                    <span class="stat-icon purple">
+                        ◷
+                    </span>
+
+                    <span class="stat-trend">
+                        Average
+                    </span>
+
+                </div>
+
+                <p>
+                    Scan Time
+                </p>
+
+                <h3 id="averageScanTime">
+                    --
+                </h3>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             LOWER GRID
+             ================================================= -->
+
+        <section class="dashboard-grid">
+
+
+            <!-- RECENT SCANS -->
+
+            <div class="dashboard-panel">
+
+                <div class="panel-header">
+
+                    <div>
+
+                        <p class="panel-label">
+                            ACTIVITY
+                        </p>
+
+                        <h2>
+                            Recent Scans
+                        </h2>
+
+                    </div>
+
+                    <a
+                        href="#"
+                        class="panel-link"
+                    >
+                        View All →
+                    </a>
+
+                </div>
+
+
+                <div
+                    id="recentScans"
+                    class="scan-list"
+                >
+
+                    <!-- Empty state -->
+
+                    <div class="empty-state">
+
+                        <div class="empty-icon">
+                            ⌕
+                        </div>
+
+                        <h3>
+                            No scans yet
+                        </h3>
+
+                        <p>
+                            Start your first website scan
+                            to see results here.
+                        </p>
+
+                        <a
+                            href="scan.html"
+                            class="btn btn-outline"
+                        >
+                            Start a Scan
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- QUICK INSIGHTS -->
+
+            <div class="dashboard-panel insights-panel">
+
+                <div class="panel-header">
+
+                    <div>
+
+                        <p class="panel-label">
+                            INTELLIGENCE
+                        </p>
+
+                        <h2>
+                            BugLens Insights
+                        </h2>
+
+                    </div>
+
+                </div>
+
+
+                <div class="insight-list">
+
+
+                    <div class="insight">
+
+                        <div class="insight-icon">
+                            ◈
+                        </div>
+
+                        <div>
+
+                            <strong>
+                                Broken Images
+                            </strong>
+
+                            <p>
+                                Detect images that fail
+                                to load correctly.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="insight">
+
+                        <div class="insight-icon">
+                            ↗
+                        </div>
+
+                        <div>
+
+                            <strong>
+                                Broken Links
+                            </strong>
+
+                            <p>
+                                Identify links returning
+                                errors or dead pages.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="insight">
+
+                        <div class="insight-icon">
+                            !
+                        </div>
+
+                        <div>
+
+                            <strong>
+                                Console Errors
+                            </strong>
+
+                            <p>
+                                Capture JavaScript errors
+                                generated by websites.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="insight">
+
+                        <div class="insight-icon">
+                            ◎
+                        </div>
+
+                        <div>
+
+                            <strong>
+                                Performance
+                            </strong>
+
+                            <p>
+                                Analyze important page
+                                performance signals.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             FOOTER
+             ================================================= -->
+
+        <footer class="dashboard-footer">
+
+            <span>
+                BugLens v1.0
+            </span>
+
+            <span>
+                Automated Digital Quality Platform
+            </span>
+
+        </footer>
+
+    </main>
+
+
+    <script
+        src="./js/dashboard.js"
+    ></script>
+
+</body>
+
+</html>

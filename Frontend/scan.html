@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Website Scanner | BugLens</title>
+
+    <link
+        rel="stylesheet"
+        href="./css/style.css"
+    >
+
+    <link
+        rel="stylesheet"
+        href="./css/dashboard.css"
+    >
+
+    <link
+        rel="stylesheet"
+        href="./css/scan.css"
+    >
+</head>
+
+
+<body>
+
+    <!-- =================================================
+         SIDEBAR
+         ================================================= -->
+
+    <aside class="sidebar">
+
+        <div class="sidebar-logo">
+
+            <a
+                href="index.html"
+                class="logo"
+            >
+                Bug<span>Lens</span>
+            </a>
+
+        </div>
+
+
+        <nav class="sidebar-nav">
+
+            <a
+                href="dashboard.html"
+                class="sidebar-link"
+            >
+                <span class="nav-icon">⌂</span>
+                <span>Overview</span>
+            </a>
+
+
+            <a
+                href="scan.html"
+                class="sidebar-link active"
+            >
+                <span class="nav-icon">⌕</span>
+                <span>Website Scanner</span>
+            </a>
+
+
+            <a
+                href="#"
+                class="sidebar-link"
+            >
+                <span class="nav-icon">◉</span>
+                <span>Fake Account Finder</span>
+
+                <span class="coming-soon">
+                    Soon
+                </span>
+            </a>
+
+
+            <a
+                href="#"
+                class="sidebar-link"
+            >
+                <span class="nav-icon">▣</span>
+                <span>Scan History</span>
+            </a>
+
+
+            <a
+                href="#"
+                class="sidebar-link"
+            >
+                <span class="nav-icon">⚙</span>
+                <span>Settings</span>
+            </a>
+
+        </nav>
+
+
+        <div class="sidebar-bottom">
+
+            <div class="sidebar-status">
+
+                <span class="status-dot"></span>
+
+                <span>
+                    BugLens Engine
+                </span>
+
+                <strong>
+                    Online
+                </strong>
+
+            </div>
+
+
+            <button
+                id="logoutButton"
+                class="logout-button"
+            >
+                <span>↪</span>
+                Logout
+            </button>
+
+        </div>
+
+    </aside>
+
+
+
+    <!-- =================================================
+         MAIN
+         ================================================= -->
+
+    <main class="dashboard-main scan-page">
+
+
+        <!-- HEADER -->
+
+        <header class="dashboard-header">
+
+            <div>
+
+                <p class="header-label">
+                    BUGLENS / WEBSITE SCANNER
+                </p>
+
+                <h1>
+                    Analyze any
+                    <span>website.</span>
+                </h1>
+
+            </div>
+
+
+            <div class="header-actions">
+
+                <div class="user-profile">
+
+                    <div class="user-avatar">
+                        U
+                    </div>
+
+                    <div class="user-details">
+
+                        <strong id="userEmail">
+                            user@example.com
+                        </strong>
+
+                        <span>
+                            Developer
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </header>
+
+
+
+        <!-- =================================================
+             SCANNER CARD
+             ================================================= -->
+
+        <section class="scanner-container">
+
+
+            <div class="scanner-heading">
+
+                <div class="scanner-icon">
+                    ⌕
+                </div>
+
+                <div>
+
+                    <p class="panel-label">
+                        WEBSITE ANALYSIS
+                    </p>
+
+                    <h2>
+                        What should we inspect?
+                    </h2>
+
+                    <p>
+                        Enter the URL of a website you want
+                        BugLens to analyze.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- URL FORM -->
+
+            <form
+                id="scanForm"
+                class="url-form"
+            >
+
+                <label for="websiteUrl">
+                    Website URL
+                </label>
+
+
+                <div class="url-input-wrapper">
+
+                    <span class="url-prefix">
+                        https://
+                    </span>
+
+                    <input
+                        type="url"
+                        id="websiteUrl"
+                        name="websiteUrl"
+                        placeholder="example.com"
+                        autocomplete="url"
+                        required
+                    >
+
+                </div>
+
+
+                <p class="input-hint">
+                    Example: https://example.com
+                </p>
+
+
+                <button
+                    type="submit"
+                    id="scanButton"
+                    class="btn btn-primary scan-button"
+                >
+                    <span class="scan-button-icon">
+                        ◈
+                    </span>
+
+                    Start Website Scan
+                </button>
+
+            </form>
+
+
+
+            <!-- =================================================
+                 WHAT WE CHECK
+                 ================================================= -->
+
+            <div class="checks-section">
+
+                <p class="panel-label">
+                    BUGLENS WILL CHECK
+                </p>
+
+
+                <div class="checks-grid">
+
+
+                    <div class="check-item">
+
+                        <span class="check-icon">
+                            ✓
+                        </span>
+
+                        <div>
+
+                            <strong>
+                                Broken Links
+                            </strong>
+
+                            <p>
+                                Find dead or unreachable links.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="check-item">
+
+                        <span class="check-icon">
+                            ✓
+                        </span>
+
+                        <div>
+
+                            <strong>
+                                Broken Images
+                            </strong>
+
+                            <p>
+                                Detect images that fail to load.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="check-item">
+
+                        <span class="check-icon">
+                            ✓
+                        </span>
+
+                        <div>
+
+                            <strong>
+                                JavaScript Errors
+                            </strong>
+
+                            <p>
+                                Capture browser console errors.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="check-item">
+
+                        <span class="check-icon">
+                            ✓
+                        </span>
+
+                        <div>
+
+                            <strong>
+                                Page Resources
+                            </strong>
+
+                            <p>
+                                Inspect scripts, styles and assets.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="check-item">
+
+                        <span class="check-icon">
+                            ✓
+                        </span>
+
+                        <div>
+
+                            <strong>
+                                SEO Signals
+                            </strong>
+
+                            <p>
+                                Check important page metadata.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="check-item">
+
+                        <span class="check-icon">
+                            ✓
+                        </span>
+
+                        <div>
+
+                            <strong>
+                                Accessibility
+                            </strong>
+
+                            <p>
+                                Identify basic accessibility issues.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             SCANNING STATE
+             ================================================= -->
+
+        <section
+            id="scanningState"
+            class="scanning-state hidden"
+        >
+
+            <div class="scanner-animation">
+
+                <div class="scan-circle circle-one"></div>
+
+                <div class="scan-circle circle-two"></div>
+
+                <div class="scan-circle circle-three"></div>
+
+                <div class="scan-core">
+                    <span></span>
+                </div>
+
+            </div>
+
+
+            <p class="panel-label">
+                BUGLENS ENGINE
+            </p>
+
+            <h2>
+                Scanning website...
+            </h2>
+
+            <p id="scanProgressText">
+                Connecting to target website
+            </p>
+
+
+            <div class="progress-container">
+
+                <div
+                    id="scanProgress"
+                    class="progress-bar"
+                ></div>
+
+            </div>
+
+
+            <div
+                id="scanSteps"
+                class="scan-steps"
+            >
+
+                <div class="scan-step active">
+                    <span>01</span>
+                    Connecting to website
+                </div>
+
+                <div class="scan-step">
+                    <span>02</span>
+                    Inspecting page
+                </div>
+
+                <div class="scan-step">
+                    <span>03</span>
+                    Checking resources
+                </div>
+
+                <div class="scan-step">
+                    <span>04</span>
+                    Detecting issues
+                </div>
+
+                <div class="scan-step">
+                    <span>05</span>
+                    Generating report
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             RESULT PLACEHOLDER
+             ================================================= -->
+
+        <section
+            id="scanResult"
+            class="scan-result hidden"
+        >
+
+            <div class="result-header">
+
+                <div>
+
+                    <p class="panel-label">
+                        SCAN COMPLETE
+                    </p>
+
+                    <h2>
+                        Analysis Result
+                    </h2>
+
+                </div>
+
+                <span
+                    id="resultStatus"
+                    class="result-status"
+                >
+                    Complete
+                </span>
+
+            </div>
+
+
+            <div class="result-url">
+
+                <span>
+                    TARGET
+                </span>
+
+                <strong id="resultUrl">
+                    --
+                </strong>
+
+            </div>
+
+
+            <div class="result-stats">
+
+                <div>
+                    <span>
+                        Issues
+                    </span>
+
+                    <strong id="resultIssues">
+                        0
+                    </strong>
+                </div>
+
+
+                <div>
+                    <span>
+                        Links
+                    </span>
+
+                    <strong id="resultLinks">
+                        0
+                    </strong>
+                </div>
+
+
+                <div>
+                    <span>
+                        Images
+                    </span>
+
+                    <strong id="resultImages">
+                        0
+                    </strong>
+                </div>
+
+
+                <div>
+                    <span>
+                        Duration
+                    </span>
+
+                    <strong id="resultDuration">
+                        --
+                    </strong>
+                </div>
+
+            </div>
+
+
+            <button
+                id="newScanButton"
+                class="btn btn-outline"
+            >
+                Start Another Scan
+            </button>
+
+        </section>
+
+
+    </main>
+
+
+
+    <script
+        src="./js/scan.js"
+    ></script>
+
+</body>
+
+</html>
